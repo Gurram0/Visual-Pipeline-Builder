@@ -1,0 +1,144 @@
+/* BaseNode.css - Base styles for all nodes */
+.base-node {
+  min-width: 200px;
+  min-height: 80px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border: 2px solid #4a5568;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1), 0 2px 4px rgba(0, 0, 0, 0.06);
+  padding: 12px;
+  color: #ffffff;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+  transition: all 0.2s ease-in-out;
+  position: relative;
+}
+
+.base-node:hover {
+  box-shadow: 0 10px 15px rgba(0, 0, 0, 0.2), 0 4px 6px rgba(0, 0, 0, 0.1);
+  transform: translateY(-2px);
+}
+
+.base-node-header {
+  margin-bottom: 8px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.base-node-title {
+  font-weight: 600;
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: #ffffff;
+}
+
+.base-node-content {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+/* Input and Label Styles */
+.base-node-content label {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.base-node-content input,
+.base-node-content select,
+.base-node-content textarea {
+  padding: 6px 8px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 6px;
+  background: rgba(255, 255, 255, 0.1);
+  color: #ffffff;
+  font-size: 12px;
+  transition: all 0.2s ease;
+}
+
+.base-node-content input:focus,
+.base-node-content select:focus,
+.base-node-content textarea:focus {
+  outline: none;
+  border-color: rgba(255, 255, 255, 0.6);
+  background: rgba(255, 255, 255, 0.15);
+  box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.1);
+}
+
+.base-node-content input::placeholder {
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.base-node-content option {
+  background: #4a5568;
+  color: #ffffff;
+}
+
+/* Node Type Variants */
+.base-node.input-node {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.base-node.output-node {
+  background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+}
+
+.base-node.llm-node {
+  background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+}
+
+.base-node.text-node {
+  background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);
+}
+
+.base-node.process-node {
+  background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);
+}
+
+.base-node.transform-node {
+  background: linear-gradient(135deg, #30cfd0 0%, #330867 100%);
+}
+
+.base-node.filter-node {
+  background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);
+  color: #2d3748;
+}
+
+.base-node.filter-node .base-node-title {
+  color: #2d3748;
+}
+
+.base-node.filter-node .base-node-content label {
+  color: rgba(45, 55, 72, 0.9);
+}
+
+.base-node.filter-node .base-node-content input,
+.base-node.filter-node .base-node-content select {
+  background: rgba(255, 255, 255, 0.8);
+  color: #2d3748;
+  border-color: rgba(45, 55, 72, 0.3);
+}
+
+.base-node.condition-node {
+  background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%);
+  color: #2d3748;
+}
+
+.base-node.condition-node .base-node-title {
+  color: #2d3748;
+}
+
+.base-node.condition-node .base-node-content label {
+  color: rgba(45, 55, 72, 0.9);
+}
+
+.base-node.condition-node .base-node-content input,
+.base-node.condition-node .base-node-content select {
+  background: rgba(255, 255, 255, 0.8);
+  color: #2d3748;
+  border-color: rgba(45, 55, 72, 0.3);
+}
+

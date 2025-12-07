@@ -1,0 +1,73 @@
+
+.draggable-node {
+  cursor: grab;
+  min-width: 100px;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  justify-content: center;
+  flex-direction: column;
+  padding: 12px 16px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  transition: all 0.2s ease;
+  border: 2px solid rgba(255, 255, 255, 0.2);
+}
+
+.draggable-node:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  border-color: rgba(255, 255, 255, 0.4);
+}
+
+.draggable-node:active {
+  cursor: grabbing;
+  transform: translateY(0);
+}
+
+.draggable-node-label {
+  color: #ffffff;
+  font-weight: 500;
+  font-size: 13px;
+  text-align: center;
+  user-select: none;
+}
+
+/* Node type specific colors */
+.draggable-node.customInput {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.draggable-node.llm {
+  background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+}
+
+.draggable-node.customOutput {
+  background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+}
+
+.draggable-node.text {
+  background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);
+}
+
+.draggable-node.process {
+  background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);
+}
+
+.draggable-node.transform {
+  background: linear-gradient(135deg, #30cfd0 0%, #330867 100%);
+}
+
+.draggable-node.filter {
+  background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);
+}
+
+.draggable-node.condition {
+  background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%);
+}
+
+.draggable-node.merge {
+  background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);
+}
+
